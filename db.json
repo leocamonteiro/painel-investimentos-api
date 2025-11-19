@@ -1,0 +1,205 @@
+{
+  "usuarios": [
+    {
+      "id": 123,
+      "nome": "Ana Souza",
+      "email": "ana.souza@gmail.com",
+      "senha": "A@na2025!"
+    },
+    {
+      "id": 124,
+      "nome": "Carlos Pereira",
+      "email": "carlos.pereira@hotmail.com",
+      "senha": "C@rlos#456"
+    },
+    {
+      "id": 125,
+      "nome": "Mariana Oliveira",
+      "email": "mariana.oliveira@yahoo.com",
+      "senha": "Mari@789"
+    },
+    {
+      "id": 126,
+      "nome": "João Mendes",
+      "email": "joao.mendes@gmail.com",
+      "senha": "Jmendes@2025"
+    },
+    {
+      "id": 127,
+      "nome": "Fernanda Lima",
+      "email": "fernanda.lima@hotmail.com",
+      "senha": "F3rn@nda!"
+    },
+    {
+      "id": 128,
+      "nome": "Ricardo Santos",
+      "email": "ricardo.santos@gmail.com",
+      "senha": "R!cardo#123"
+    },
+    {
+      "id": 129,
+      "nome": "Beatriz Almeida",
+      "email": "beatriz.almeida@yahoo.com",
+      "senha": "B3@triz2025"
+    },
+    {
+      "id": 130,
+      "nome": "Lucas Ferreira",
+      "email": "lucas.ferreira@gmail.com",
+      "senha": "L#ucas456"
+    },
+    {
+      "id": 131,
+      "nome": "Patrícia Gomes",
+      "email": "patricia.gomes@hotmail.com",
+      "senha": "P@tricia789"
+    },
+    {
+      "id": 132,
+      "nome": "Eduardo Costa",
+      "email": "eduardo.costa@gmail.com",
+      "senha": "E#duardo2025"
+    }
+  ],
+
+  "perfis": [
+    {
+      "clienteId": 123,
+      "perfil": "Moderado",
+      "descricao": "Busca equilíbrio entre segurança e rentabilidade.",
+      "pontuacao": 65
+    },
+    {
+      "clienteId": 124,
+      "perfil": "Conservador",
+      "descricao": "Prioriza segurança e liquidez, com baixa tolerância a riscos.",
+      "pontuacao": 40
+    },
+    {
+      "clienteId": 125,
+      "perfil": "Agressivo",
+      "descricao": "Aceita alta volatilidade para buscar maior rentabilidade.",
+      "pontuacao": 85
+    },
+    {
+      "clienteId": 126,
+      "perfil": "Moderado",
+      "descricao": "Perfil equilibrado, aceita algum risco para melhorar ganhos.",
+      "pontuacao": 60
+    },
+    {
+      "clienteId": 127,
+      "perfil": "Conservador",
+      "descricao": "Prefere investimentos seguros e previsíveis.",
+      "pontuacao": 35
+    },
+    {
+      "clienteId": 128,
+      "perfil": "Agressivo",
+      "descricao": "Busca oportunidades agressivas com alta exposição ao risco.",
+      "pontuacao": 90
+    },
+    {
+      "clienteId": 129,
+      "perfil": "Moderado",
+      "descricao": "Equilibra renda fixa e variável para crescimento sustentável.",
+      "pontuacao": 55
+    },
+    {
+      "clienteId": 130,
+      "perfil": "Conservador",
+      "descricao": "Foco em segurança e liquidez, evitando oscilações.",
+      "pontuacao": 30
+    },
+    {
+      "clienteId": 131,
+      "perfil": "Agressivo",
+      "descricao": "Aceita riscos elevados para maximizar ganhos no longo prazo.",
+      "pontuacao": 88
+    },
+    {
+      "clienteId": 132,
+      "perfil": "Moderado",
+      "descricao": "Busca retornos consistentes com risco controlado.",
+      "pontuacao": 62
+    }
+  ],
+
+  "investimentos": [
+    { "id": 1, "clienteId": 123, "tipo": "CDB", "valor": 5000, "rentabilidade": 0.12, "data": "2025-01-15" },
+    { "id": 2, "clienteId": 123, "tipo": "Fundo Multimercado", "valor": 3000, "rentabilidade": 0.08, "data": "2025-03-10" },
+    { "id": 3, "clienteId": 123, "tipo": "LCI", "valor": 6500, "rentabilidade": 0.08, "data": "2025-04-05" },
+    { "id": 4, "clienteId": 123, "tipo": "Tesouro Selic", "valor": 4000, "rentabilidade": 0.09, "data": "2025-05-12" },
+
+    { "id": 5, "clienteId": 124, "tipo": "Tesouro Selic", "valor": 8000, "rentabilidade": 0.09, "data": "2025-02-20" },
+    { "id": 6, "clienteId": 124, "tipo": "CDB", "valor": 4000, "rentabilidade": 0.11, "data": "2025-03-15" },
+
+    { "id": 7, "clienteId": 125, "tipo": "Ações", "valor": 12000, "rentabilidade": 0.15, "data": "2025-01-30" },
+    { "id": 8, "clienteId": 125, "tipo": "ETF BOVA11", "valor": 7000, "rentabilidade": 0.14, "data": "2025-03-22" },
+    { "id": 9, "clienteId": 125, "tipo": "Fundo Multimercado", "valor": 5000, "rentabilidade": 0.09, "data": "2025-04-18" },
+    { "id": 10, "clienteId": 125, "tipo": "Debêntures", "valor": 6000, "rentabilidade": 0.13, "data": "2025-05-10" },
+
+    { "id": 11, "clienteId": 126, "tipo": "LCI", "valor": 7500, "rentabilidade": 0.10, "data": "2025-02-12" },
+    { "id": 12, "clienteId": 126, "tipo": "Tesouro IPCA", "valor": 9000, "rentabilidade": 0.07, "data": "2025-03-05" },
+    { "id": 13, "clienteId": 126, "tipo": "CDB", "valor": 4500, "rentabilidade": 0.12, "data": "2025-04-25" },
+
+    { "id": 14, "clienteId": 127, "tipo": "Fundo Imobiliário", "valor": 6500, "rentabilidade": 0.11, "data": "2025-01-28" },
+    { "id": 15, "clienteId": 127, "tipo": "Debêntures", "valor": 8000, "rentabilidade": 0.13, "data": "2025-03-12" },
+    { "id": 16, "clienteId": 127, "tipo": "CDB", "valor": 5000, "rentabilidade": 0.12, "data": "2025-04-30" },
+    { "id": 17, "clienteId": 127, "tipo": "Tesouro Selic", "valor": 4000, "rentabilidade": 0.09, "data": "2025-05-15" },
+
+    { "id": 18, "clienteId": 128, "tipo": "Ações", "valor": 15000, "rentabilidade": 0.16, "data": "2025-02-10" },
+    { "id": 19, "clienteId": 128, "tipo": "Fundo Multimercado", "valor": 4000, "rentabilidade": 0.08, "data": "2025-03-20" },
+
+    { "id": 20, "clienteId": 129, "tipo": "Tesouro Selic", "valor": 8500, "rentabilidade": 0.09, "data": "2025-01-18" },
+    { "id": 21, "clienteId": 129, "tipo": "CDB", "valor": 6000, "rentabilidade": 0.12, "data": "2025-03-08" },
+    { "id": 22, "clienteId": 129, "tipo": "Fundo Imobiliário", "valor": 5500, "rentabilidade": 0.10, "data": "2025-04-15" },
+    { "id": 23, "clienteId": 129, "tipo": "Debêntures", "valor": 7000, "rentabilidade": 0.13, "data": "2025-05-20" },
+    { "id": 24, "clienteId": 129, "tipo": "LCI", "valor": 5000, "rentabilidade": 0.09, "data": "2025-06-05" },
+
+    { "id": 25, "clienteId": 130, "tipo": "ETF BOVA11", "valor": 9000, "rentabilidade": 0.14, "data": "2025-02-05" },
+    { "id": 26, "clienteId": 130, "tipo": "Ações", "valor": 13000, "rentabilidade": 0.17, "data": "2025-03-25" },
+
+    { "id": 27, "clienteId": 131, "tipo": "LCI", "valor": 6000, "rentabilidade": 0.08, "data": "2025-01-22" },
+    { "id": 28, "clienteId": 131, "tipo": "Debêntures", "valor": 7500, "rentabilidade": 0.13, "data": "2025-03-14" },
+    { "id": 29, "clienteId": 131, "tipo": "CDB", "valor": 5000, "rentabilidade": 0.12, "data": "2025-05-03" },
+
+    { "id": 30, "clienteId": 132, "tipo": "Fundo Imobiliário", "valor": 7000, "rentabilidade": 0.11, "data": "2025-02-08" },
+    { "id": 31, "clienteId": 132, "tipo": "Tesouro IPCA", "valor": 9500, "rentabilidade": 0.07, "data": "2025-03-18" },
+    { "id": 32, "clienteId": 132, "tipo": "Criptomoeda Bitcoin", "valor": 3000, "rentabilidade": 0.30, "data": "2025-04-20" },
+    { "id": 33, "clienteId": 132, "tipo": "Ações", "valor": 12000, "rentabilidade": 0.15, "data": "2025-05-25" }
+  ],
+
+"produtos": [
+    { "id": 201, "nome": "CDB Caixa Liquidez Diária", "tipo": "CDB", "rentabilidade": 0.12, "risco": "Baixo" },
+    { "id": 202, "nome": "CDB Caixa Prefixado 2027", "tipo": "CDB", "rentabilidade": 0.13, "risco": "Baixo" },
+    { "id": 203, "nome": "CDB Caixa Pós CDI", "tipo": "CDB", "rentabilidade": 0.11, "risco": "Baixo" },
+    { "id": 204, "nome": "LCI Caixa Imobiliária 3 anos", "tipo": "LCI", "rentabilidade": 0.10, "risco": "Baixo" },
+    { "id": 205, "nome": "LCI Caixa IPCA+ 2028", "tipo": "LCI", "rentabilidade": 0.09, "risco": "Baixo" },
+    { "id": 206, "nome": "LCA Caixa Agronegócio 2 anos", "tipo": "LCA", "rentabilidade": 0.10, "risco": "Baixo" },
+    { "id": 207, "nome": "LCA Caixa IPCA+ 2029", "tipo": "LCA", "rentabilidade": 0.09, "risco": "Baixo" },
+    { "id": 208, "nome": "Tesouro Selic 2027", "tipo": "Tesouro Direto", "rentabilidade": 0.09, "risco": "Baixo" },
+    { "id": 209, "nome": "Tesouro IPCA+ 2035", "tipo": "Tesouro Direto", "rentabilidade": 0.07, "risco": "Baixo" },
+    { "id": 210, "nome": "Tesouro Prefixado 2030", "tipo": "Tesouro Direto", "rentabilidade": 0.11, "risco": "Baixo" },
+    { "id": 211, "nome": "Fundo Renda Fixa Caixa RF", "tipo": "Fundo", "rentabilidade": 0.08, "risco": "Baixo" },
+    { "id": 212, "nome": "Fundo Multimercado Caixa Alpha", "tipo": "Fundo", "rentabilidade": 0.12, "risco": "Médio" },
+    { "id": 213, "nome": "Fundo Ações Caixa Brasil", "tipo": "Fundo", "rentabilidade": 0.18, "risco": "Alto" },
+    { "id": 214, "nome": "Fundo Imobiliário Caixa FII", "tipo": "FII", "rentabilidade": 0.10, "risco": "Médio" },
+    { "id": 215, "nome": "Fundo Previdência VGBL Caixa", "tipo": "Previdência", "rentabilidade": 0.07, "risco": "Baixo" },
+    { "id": 216, "nome": "Fundo Previdência PGBL Caixa", "tipo": "Previdência", "rentabilidade": 0.07, "risco": "Baixo" },
+    { "id": 217, "nome": "Ações Petrobras PN via Caixa", "tipo": "Ações", "rentabilidade": 0.20, "risco": "Alto" },
+    { "id": 218, "nome": "Ações Vale ON via Caixa", "tipo": "Ações", "rentabilidade": 0.19, "risco": "Alto" },
+    { "id": 219, "nome": "ETF BOVA11 via Caixa", "tipo": "ETF", "rentabilidade": 0.15, "risco": "Médio" },
+    { "id": 220, "nome": "ETF IVVB11 via Caixa", "tipo": "ETF", "rentabilidade": 0.14, "risco": "Médio" },
+    { "id": 221, "nome": "Debêntures Caixa Infraestrutura", "tipo": "Debêntures", "rentabilidade": 0.13, "risco": "Médio" },
+    { "id": 222, "nome": "Debêntures Incentivadas Caixa", "tipo": "Debêntures", "rentabilidade": 0.14, "risco": "Médio" },
+    { "id": 223, "nome": "Fundo Cambial Caixa Dólar", "tipo": "Fundo", "rentabilidade": 0.09, "risco": "Médio" },
+    { "id": 224, "nome": "Fundo Multimercado Caixa Global", "tipo": "Fundo", "rentabilidade": 0.13, "risco": "Médio" },
+    { "id": 225, "nome": "Fundo Caixa Small Caps", "tipo": "Fundo", "rentabilidade": 0.17, "risco": "Alto" },
+    { "id": 226, "nome": "Fundo Caixa Dividendos", "tipo": "Fundo", "rentabilidade": 0.16, "risco": "Alto" },
+    { "id": 227, "nome": "Fundo Caixa Infraestrutura", "tipo": "Fundo", "rentabilidade": 0.12, "risco": "Médio" },
+    { "id": 228, "nome": "Fundo Caixa Crédito Privado", "tipo": "Fundo", "rentabilidade": 0.11, "risco": "Médio" },
+    { "id": 229, "nome": "Fundo Caixa IPCA+", "tipo": "Fundo", "rentabilidade": 0.09, "risco": "Baixo" },
+    { "id": 230, "nome": "Fundo Caixa Renda Global", "tipo": "Fundo", "rentabilidade": 0.10, "risco": "Médio" }
+]
+}
